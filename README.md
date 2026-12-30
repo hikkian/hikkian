@@ -16,7 +16,7 @@ Full-stack & AI systems engineer from **Astana, Kazakhstan**, working across **G
 **Local AI & Quantization** · [Shura](https://github.com/hikkian/shura) & [Mukhtasar Wasit v2](https://huggingface.co/hikkian/Qwen4-35B-A3B-Mukhtasar-Wasit-v2-GGUF) — running 35B-class models offline on an ordinary gaming PC (15.20 GB, 0% QAT, 196K context) while keeping the desktop responsive.<br>
 **Desktop Harness** · [Shura Rahl](https://github.com/hikkian/shura-rahl) — native 7.3 MB Tauri v2 + Rust desktop harness with modular extensions, sandboxing, voice ASR, and live VRAM/KV telemetry.<br>
 **Multi-Agent Tooling** · [Barid](https://github.com/hikkian/barid) — zero-dependency task & resource relay board for coordinating parallel coding sessions (v1.0.2).<br>
-**Awards** · Bronze Medal at the International Eurasian Olympiad in Informatics and the Kazakhstan National Olympiad in Informatics.<br>
+**Backend & Systems** · Go, Python, C++, Rust, TypeScript · REST APIs, FastAPI, PostgreSQL, Docker, Linux.<br>
 **Languages** · Kazakh and Russian (native), English (B2).
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hikkian/hikkian/output/title-projects-dark.svg"><img src="https://raw.githubusercontent.com/hikkian/hikkian/output/title-projects-light.svg" width="100%" alt="Featured work"></picture>
