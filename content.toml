@@ -1,59 +1,119 @@
-# Тексты картинок профиля. Поменяй текст в кавычках, нажми "Commit changes" —
-# через 1–2 минуты GitHub сам перерисует картинки (правила: .github/EDITING.md).
-# Только латиница: кириллицы в шрифте нет.
+# Единственный файл настроек профиля (Single Source of Truth).
+# Поменяй любой текст ниже -> нажми "Commit changes" на GitHub ->
+# через ~1 минуту GitHub Actions сам перерисует все картинки (dark + light).
+# Локально (чтобы обновить и README.md, и превью):
+#   python tools/gen_assets.py content.toml dist --readme README.md
+# Подробно: .github/EDITING.md (в SVG используется только латиница).
 
 [header]
 name = "Alisher Sharipov"
-title = "AI / Full Stack developer"
-# фразы, которые по очереди печатаются под заголовком
+title = "AI Systems & Full-Stack Engineer"
+location = "ASTANA, KZ · UTC+5"
 phrases = [
-  "building open-source projects",
-  "local LLMs on consumer GPUs",
-  "orchestrating AI agent sessions",
-  "Go · Python · C++",
+  "local 35B LLMs on an ordinary gaming PC",
+  "custom trellis quantization & GPU kernels",
+  "Go · Python · C++ · Rust · TypeScript",
+  "building open-source local AI tooling",
+]
+highlights = [
+  { label = "QUANTIZATION", value = "35B in 15.20 GB", note = "0% QAT · 196K ctx" },
+  { label = "DESKTOP HARNESS", value = "Shura Rahl v1.2", note = "7.3 MB · Tauri v2" },
+  { label = "OLYMPIAD", value = "Eurasian OI", note = "Bronze · KZ National" },
+  { label = "OPEN SOURCE", value = "Apache-2.0 / MIT", note = "Local-first stack" },
 ]
 
-# Карточки проектов. file — имя картинки (card-<file>-light.svg), его не меняй,
-# иначе надо поменять и README.md. text — до 3 строк, tags — 2–3 коротких.
+# Кнопки под баннером
+[[links]]
+label = "Hugging Face"
+value = "hikkian"
+url = "https://huggingface.co/hikkian"
+logo = "huggingface"
+
+[[links]]
+label = "LinkedIn"
+value = "hikkian"
+url = "https://linkedin.com/in/hikkian"
+logo = "linkedin"
+
+[[links]]
+label = "Email"
+value = "alishar2005@gmail.com"
+url = "mailto:alishar2005@gmail.com"
+logo = "gmail"
+
+# Блок "About me" (попадает в README.md при --readme)
+[about]
+intro = "Full-stack & AI systems engineer from **Astana, Kazakhstan**, working across **Go, Python, C++, Rust, and TypeScript**. I build local-first AI runtimes, custom quantization pipelines, and developer tooling."
+bullets = [
+  { head = "Local AI & Quantization", text = "[Shura](https://github.com/hikkian/shura) & [Mukhtasar Wasit v2](https://huggingface.co/hikkian/Qwen4-35B-A3B-Mukhtasar-Wasit-v2-GGUF) — running 35B-class models offline on an ordinary gaming PC (15.20 GB, 0% QAT, 196K context) while keeping the desktop responsive." },
+  { head = "Desktop Harness", text = "[Shura Rahl](https://github.com/hikkian/shura-rahl) — native 7.3 MB Tauri v2 + Rust desktop harness with modular extensions, sandboxing, voice ASR, and live VRAM/KV telemetry." },
+  { head = "Multi-Agent Tooling", text = "[Barid](https://github.com/hikkian/barid) — zero-dependency task & resource relay board for coordinating parallel coding sessions (v1.0.2)." },
+  { head = "Awards", text = "Bronze Medal at the International Eurasian Olympiad in Informatics and the Kazakhstan National Olympiad in Informatics." },
+  { head = "Languages", text = "Kazakh and Russian (native), English (B2)." },
+]
+
+# Карточки проектов (2x2 сетка). featured = true даёт мягкую изумрудную подсветку.
 [[cards]]
-file = "shura"
-mark = "S"
-title = "Shura"
-status = "pre-1.0 · MIT"
-text = "Fully local AI coding agent for a regular gaming PC: own inference engine, MoE expert cache, and a desktop that stays yours."
-tags = ["own engine", "MoE expert cache", "PC split"]
-footer = "Python · Shell"
+file = "shura-rahl"
+url = "https://github.com/hikkian/shura-rahl"
+mark = "SR"
+title = "Shura Rahl"
+status = "v1.2.0 · Apache-2.0"
+featured = true
+text = "Native 7.3 MB desktop harness for local AI: modular core, bwrap sandbox, live VRAM & KV radar, voice ASR, and session audit."
+tags = ["Tauri v2", "sandbox", "modular"]
+footer = "Rust · TypeScript · Python"
+
+[[cards]]
+file = "wasit-v2"
+url = "https://huggingface.co/hikkian/Qwen4-35B-A3B-Mukhtasar-Wasit-v2-GGUF"
+mark = "MW"
+title = "Mukhtasar Wasit v2"
+status = "15.20 GB · 0% QAT"
+featured = true
+text = "Qwen4-35B-A3B trellis quant (MKHTCQ1): 111/121 live eval, 15/15 at 196K NIAH, 5/5 vision, -5.3 GB vs IQ4_XS."
+tags = ["trellis quant", "196K ctx", "zero-forgetting"]
+footer = "C++ · HIP · Python · GGUF"
 
 [[cards]]
 file = "barid"
+url = "https://github.com/hikkian/barid"
 mark = "B"
 title = "Barid"
 status = "v1.0.2 · MIT"
-text = "A prompt relay board for people who run several AI agent sessions: order, dependencies, shared resources, file conflicts."
-tags = ["agent skill", "zero-dependency", "browser panel"]
+featured = false
+text = "Zero-dependency prompt & resource relay board for parallel AI sessions: task order, GPU/file locks, and live web panel."
+tags = ["relay board", "zero-deps", "web UI"]
 footer = "Python · Linux · macOS · Windows"
 
 [[cards]]
-file = "shuracode"
-mark = "SC"
-title = "ShuraCode"
-status = "MIT"
-text = "Private, local AI coding agent for the terminal, with a memory that lasts across sessions. Built on OpenCode."
-tags = ["terminal", "local-first", "memory"]
-footer = "Python · TypeScript"
+file = "shura"
+url = "https://github.com/hikkian/shura"
+mark = "S"
+title = "Shura"
+status = "Local AI · MIT"
+featured = false
+text = "Offline AI runtime and gateway for an ordinary gaming PC: custom inference kernels, MoE expert streaming, smooth desktop."
+tags = ["own engine", "MoE streaming", "offline"]
+footer = "C++ · HIP · Python · Go"
 
-# Карточка "Right now": 3 коротких пункта
+# Полноширинная строка статуса под карточками (3 колонки)
 [now]
-title = "Right now"
+title = "RIGHT NOW"
 items = [
-  { head = "Shura", text = "moving to Inkling 2 Mini with own GPU kernels" },
-  { head = "Barid", text = "1.0 is out; small releases from user feedback" },
+  { head = "Shipping", text = "Shura Rahl v1.2 & Wasit v2 GGUF" },
+  { head = "Research", text = "Trellis quant & custom HIP kernels" },
   { head = "Based in", text = "Astana, Kazakhstan (UTC+5)" },
 ]
+
+# Стек технологий
+[stack]
+icons = ["go", "py", "cpp", "rust", "ts", "react", "postgres", "docker", "linux", "git"]
+ai_tags = ["llama.cpp", "ROCm / HIP", "Tauri v2", "FastAPI", "Qdrant", "RAG"]
 
 # Заголовки разделов
 [titles]
 about = "About me"
-projects = "Featured projects"
+projects = "Featured work"
 stack = "Tech stack"
-activity = "Commit history"
+activity = "Commit activity"
