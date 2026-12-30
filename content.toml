@@ -18,7 +18,7 @@ phrases = [
 highlights = [
   { label = "QUANTIZATION", value = "35B in 15.20 GB", note = "0% QAT · 196K ctx" },
   { label = "DESKTOP HARNESS", value = "Shura Rahl v1.2", note = "7.3 MB · Tauri v2" },
-  { label = "OLYMPIAD", value = "Eurasian OI", note = "Bronze · KZ National" },
+  { label = "INFERENCE ENGINE", value = "shura.cpp", note = "HIP kernels · Trellis" },
   { label = "OPEN SOURCE", value = "Apache-2.0 / MIT", note = "Local-first stack" },
 ]
 
@@ -48,7 +48,7 @@ bullets = [
   { head = "Local AI & Quantization", text = "[Shura](https://github.com/hikkian/shura) & [Mukhtasar Wasit v2](https://huggingface.co/hikkian/Qwen4-35B-A3B-Mukhtasar-Wasit-v2-GGUF) — running 35B-class models offline on an ordinary gaming PC (15.20 GB, 0% QAT, 196K context) while keeping the desktop responsive." },
   { head = "Desktop Harness", text = "[Shura Rahl](https://github.com/hikkian/shura-rahl) — native 7.3 MB Tauri v2 + Rust desktop harness with modular extensions, sandboxing, voice ASR, and live VRAM/KV telemetry." },
   { head = "Multi-Agent Tooling", text = "[Barid](https://github.com/hikkian/barid) — zero-dependency task & resource relay board for coordinating parallel coding sessions (v1.0.2)." },
-  { head = "Awards", text = "Bronze Medal at the International Eurasian Olympiad in Informatics and the Kazakhstan National Olympiad in Informatics." },
+  { head = "Backend & Systems", text = "Go, Python, C++, Rust, TypeScript · REST APIs, FastAPI, PostgreSQL, Docker, Linux." },
   { head = "Languages", text = "Kazakh and Russian (native), English (B2)." },
 ]
 
